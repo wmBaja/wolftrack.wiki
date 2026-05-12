@@ -11,6 +11,10 @@ The WolfTrack Dashboard is a desktop application for visualizing telemetry from 
 
 ## Quick Start
 
+### ⬇️ Installation
+
+Download the latest release from the [here](https://github.com/wmBaja/wolftrack-dashboard/releases/latest/).
+
 ### 🛜 Viewing Live Data
 1.  **DBC**: Open the **File Manager** (☰) and upload/select your `.dbc` file.
 2.  **Connect**: Click **Data Source** (top-right), enter the DAQ IP, and click **Connect**.
