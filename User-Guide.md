@@ -1,12 +1,11 @@
 # WolfTrack Dashboard — User Guide
-
-**Pack Motorsports Baja SAE**
+### Pack Motorsports Baja SAE
 
 ---
 
 ## Overview
 
-The WolfTrack Dashboard is a desktop application for visualizing telemetry from the Baja SAE data acquisition system. It can display **live CAN bus data** streamed from the DAQ hardware in real time, or **replay recorded log files** from past sessions.   
+The WolfTrack Dashboard is a desktop application for visualizing telemetry from the WolfTrack data acquisition system. It can display **live CAN bus data** streamed from the DAQ hardware in real time, or **replay recorded log files** from past sessions.   
 ---
 
 ## The Interface at a Glance
